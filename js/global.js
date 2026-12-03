@@ -610,7 +610,7 @@ function initLiveChatWidget() {
   renderChats();
 
 toggleBtn.addEventListener("click", () => {
-  const currentUser = JSON.parse(localStorage.getItem("skm_user"));
+  const currentUser = getCurrentUser();
   if (!currentUser) {
     alert("Silakan masuk (login) terlebih dahulu untuk menggunakan fitur Chat Admin.");
     window.location.href = "masuk.html";
