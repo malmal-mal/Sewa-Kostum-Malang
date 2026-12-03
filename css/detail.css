@@ -1,0 +1,303 @@
+.detail-main {
+  padding: 40px 8% 60px;
+  flex: 1;
+}
+
+.detail-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.btn-back-arrow {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-dark);
+  padding-top: 8px;
+}
+
+.detail-image-card {
+  width: 340px;
+  height: 360px;
+  background-color: var(--white);
+  border: 1px solid #eadcd4;
+  border-radius: 16px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  flex-shrink: 0;
+}
+
+.detail-image-card img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.detail-info-col {
+  flex: 1;
+}
+
+.detail-info-col h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.detail-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #38761D;
+  margin-bottom: 12px;
+}
+
+.detail-tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.tag-pill {
+  background-color: var(--cream-bg);
+  color: var(--brown-accent);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 14px;
+  border-radius: 12px;
+  border: 1px solid #e8d8ce;
+}
+
+.detail-section-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.size-badge {
+  display: inline-block;
+  background-color: var(--cream-bg);
+  border: 1px solid #e5d5cb;
+  border-radius: 12px;
+  padding: 6px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+}
+
+/* ==================== KALENDER & DURASI ==================== */
+.date-duration-grid {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.calendar-card {
+  background-color: var(--white);
+  border: 1px solid #e6d7ce;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: var(--shadow-soft);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.calendar-header select {
+  border: 1px solid #e0d3cb;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--white);
+}
+
+.calendar-weekdays,
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  gap: 3px;
+}
+
+.calendar-weekdays div {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-muted);
+  padding-bottom: 4px;
+}
+
+.cal-day {
+  font-size: 11px;
+  padding: 5px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.cal-day:hover:not(.empty) {
+  background-color: var(--pink-pastel);
+}
+
+.cal-day.selected {
+  background-color: var(--text-dark);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.cal-day.in-range {
+  background-color: var(--cream-bg);
+  color: var(--brown-accent);
+  font-weight: 600;
+}
+
+.cal-day.empty {
+  cursor: default;
+}
+
+.duration-summary-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.duration-box {
+  background-color: var(--white);
+  border: 1px solid #e6d7ce;
+  border-radius: 12px;
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.qty-stepper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-stepper button {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 1px solid #dccdc4;
+  background-color: var(--cream-bg);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.summary-mini-box {
+  background-color: var(--white);
+  border: 1px solid #e6d7ce;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-muted);
+  border-bottom: 1px solid #f2e8e2;
+  padding-bottom: 6px;
+}
+
+.summary-row strong {
+  color: var(--text-dark);
+}
+
+.summary-item-desc {
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  border-bottom: 1px solid #f2e8e2;
+  padding-bottom: 6px;
+}
+
+.summary-item-desc span {
+  color: var(--text-muted);
+  font-size: 10px;
+}
+
+.summary-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.summary-total-row strong {
+  font-size: 14px;
+  color: #38761D;
+}
+
+/* ==================== ACTION BUTTONS ==================== */
+.detail-action-buttons {
+  display: flex;
+  gap: 14px;
+}
+
+.btn-add-cart {
+  width: 58px;
+  height: 48px;
+  background-color: var(--dark-green);
+  color: var(--white);
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-add-cart:hover {
+  background-color: var(--dark-green-hover);
+}
+
+.btn-sewa-sekarang {
+  flex: 1;
+  height: 48px;
+  background-color: var(--pink-btn);
+  color: var(--text-dark);
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-sewa-sekarang:hover {
+  background-color: var(--pink-btn-hover);
+}
+
+@media (max-width: 850px) {
+  .detail-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+  .date-duration-grid {
+    grid-template-columns: 1fr;
+  }
+}

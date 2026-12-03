@@ -1,0 +1,262 @@
+.keranjang-main {
+  padding: 36px 8% 60px;
+  flex: 1;
+}
+
+.keranjang-container {
+  background-color: var(--cream-bg);
+  border-radius: 18px;
+  padding: 30px 34px;
+  max-width: 1020px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-soft);
+}
+
+.keranjang-container h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--brown-accent);
+  margin-bottom: 18px;
+}
+
+.keranjang-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 560px;
+  margin-bottom: 14px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkbox-label input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--dark-green);
+}
+
+.btn-hapus-terpilih {
+  background-color: var(--dark-green);
+  color: var(--white);
+  border: none;
+  border-radius: 10px;
+  padding: 5px 14px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.keranjang-layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.keranjang-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cart-item-card {
+  background-color: var(--white);
+  border: 1px solid #eadcd4;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cart-item-card input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--dark-green);
+}
+
+.cart-item-img {
+  width: 72px;
+  height: 78px;
+  border: 1px solid #efe3dc;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  flex-shrink: 0;
+}
+
+.cart-item-img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.cart-item-price {
+  font-size: 12px;
+  font-weight: 700;
+  color: #38761D;
+  margin-bottom: 5px;
+}
+
+.cart-item-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.mini-badge {
+  background-color: var(--cream-bg);
+  border: 1px solid #eadad0;
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 10px;
+  color: var(--brown-accent);
+}
+
+.btn-ubah-tanggal {
+  display: inline-block;
+  background-color: var(--dark-green);
+  color: var(--white);
+  font-size: 10px;
+  padding: 3px 12px;
+  border-radius: 10px;
+}
+
+.cart-item-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 74px;
+}
+
+.btn-trash {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-dark);
+  font-size: 16px;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e2d4cc;
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.qty-box button {
+  background: none;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+/* ==================== RINGKASAN SEWA ==================== */
+.ringkasan-card {
+  background-color: var(--white);
+  border: 1px solid #eadcd4;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: var(--shadow-soft);
+}
+
+.ringkasan-card h3 {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--brown-accent);
+  margin-bottom: 14px;
+}
+
+.ringkasan-sub {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ringkasan-breakdown {
+  border-bottom: 1px solid #efe3dc;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.breakdown-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.breakdown-line span:last-child {
+  color: #38761D;
+  font-weight: 600;
+}
+
+.ringkasan-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.ringkasan-total span {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ringkasan-total strong {
+  font-size: 18px;
+  color: #38761D;
+}
+
+.btn-lanjut-bayar {
+  width: 100%;
+  background-color: var(--dark-green);
+  color: var(--white);
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-lanjut-bayar:hover {
+  background-color: var(--dark-green-hover);
+}
+
+@media (max-width: 850px) {
+  .keranjang-layout {
+    grid-template-columns: 1fr;
+  }
+}

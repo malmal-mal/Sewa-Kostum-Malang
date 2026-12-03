@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Kostum - Sewa Kostum Malang</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/detail.css">
+</head>
+<body>
+  <header class="navbar" id="global-navbar"></header>
+
+  <main class="detail-main">
+    <div class="detail-wrapper">
+      <a href="katalog.html" class="btn-back-arrow" title="Kembali ke Katalog">&larr;</a>
+
+      <!-- Kotak Foto Produk -->
+      <div class="detail-image-card">
+        <img id="detailImg" src="" alt="Foto Kostum">
+      </div>
+
+      <!-- Informasi & Kalender Sewa -->
+      <div class="detail-info-col">
+        <h1 id="detailTitle">Racoon</h1>
+        <div class="detail-price" id="detailPrice">Rp. 50.000 /Hari</div>
+
+        <div class="detail-tags" id="detailTags">
+          <span class="tag-pill">Dewasa</span>
+          <span class="tag-pill">Onesie</span>
+        </div>
+
+        <div class="detail-section-label">Ukuran Tersedia</div>
+        <div class="size-badge" id="detailSize">All Size (Max BB 90kg TB 175cm)</div>
+
+        <div class="detail-section-label">Pilih Tanggal &amp; Durasi</div>
+        <div class="date-duration-grid">
+          <!-- Mini Kalender -->
+          <div class="calendar-card">
+            <div class="calendar-header">
+              <span>&#9734;</span>
+              <select id="calMonthSelect"></select>
+              <select id="calYearSelect"></select>
+              <span>&#9734;</span>
+            </div>
+            <div class="calendar-weekdays">
+              <div>M</div><div>S</div><div>S</div><div>R</div><div>K</div><div>J</div><div>S</div>
+            </div>
+            <div class="calendar-days" id="calendarDaysGrid"></div>
+          </div>
+
+          <!-- Durasi & Ringkasan Biaya -->
+          <div class="duration-summary-col">
+            <div class="duration-box">
+              <span>Durasi (Hari)</span>
+              <div class="qty-stepper">
+                <button type="button" id="btnDurMinus">-</button>
+                <span id="durationValue">1</span>
+                <button type="button" id="btnDurPlus">+</button>
+              </div>
+            </div>
+
+            <div class="summary-mini-box">
+              <div class="summary-row">
+                <span>Jadwal Terpilih</span>
+                <strong id="selectedDateText">-</strong>
+              </div>
+              <div class="summary-item-desc">
+                <strong id="summaryProductName">1 x Racoon All Size</strong>
+                <span id="summaryDateRange">Durasi 1 Hari</span>
+              </div>
+              <div class="summary-total-row">
+                <span>Total Biaya Sewa</span>
+                <strong id="totalRentCost">Rp. 50.000</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tombol Aksi -->
+        <div class="detail-action-buttons">
+          <button type="button" class="btn-add-cart" id="btnAddToCart" title="Tambah ke Keranjang">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1.003 1.003 0 0 0 20 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+          </button>
+          <button type="button" class="btn-sewa-sekarang" id="btnSewaSekarang">Sewa Sekarang</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" id="global-footer"></footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/detail.js"></script>
+</body>
+</html>

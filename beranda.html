@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda - Sewa Kostum Malang</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/beranda.css">
+</head>
+<body>
+  <!-- Navbar Otomatis (Pengunjung / Punya Akun) -->
+  <header class="navbar" id="global-navbar"></header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-left">
+      <span class="hero-badge">Sewa Kostum</span>
+      <h1>Wujudkan<br>Karaktermu<br>Di Sini!</h1>
+      <p>Pilihan kostum onesie, halloween, profesi, hingga anime &amp; baju adat. Sudah dicuci bersih, wangi, dan siap dipakai di hari spesialmu.</p>
+      <a href="katalog.html" class="btn-jelajahi">Jelajahi Katalog</a>
+    </div>
+    <div class="hero-right">
+      <div class="hero-graphic-box">
+        <img src="img/hero-dino.png" alt="Maskot Sewa Kostum Malang" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="hero-fallback-card" style="display:none;">
+          <div class="bubble-tag">Banyak Pilihan Kostum!</div>
+          <p>Letakkan gambar maskot &amp; kolase kostum di <strong>img/hero-dino.png</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kategori (5 Kategori: Onesie, Halloween, Profesi, Anime, Pakaian Adat) -->
+  <section class="section-container">
+    <div class="section-header">
+      <h2>Kategori</h2>
+    </div>
+    <div class="kategori-grid">
+      <a href="katalog.html?kategori=Onesie" class="kategori-item">
+        <div class="kategori-circle">
+          <img src="img/kat-onesie.png" alt="Onesie" onerror="this.style.display='none'">
+        </div>
+        <span>Onesie</span>
+      </a>
+      <a href="katalog.html?kategori=Halloween" class="kategori-item">
+        <div class="kategori-circle">
+          <img src="img/kat-halloween.png" alt="Halloween" onerror="this.style.display='none'">
+        </div>
+        <span>Halloween</span>
+      </a>
+      <a href="katalog.html?kategori=Profesi" class="kategori-item">
+        <div class="kategori-circle">
+          <img src="img/kat-profesi.png" alt="Profesi" onerror="this.style.display='none'">
+        </div>
+        <span>Profesi</span>
+      </a>
+      <a href="katalog.html?kategori=Anime" class="kategori-item">
+        <div class="kategori-circle">
+          <img src="img/kat-anime.png" alt="Anime" onerror="this.style.display='none'">
+        </div>
+        <span>Anime</span>
+      </a>
+      <a href="katalog.html?kategori=Pakaian Adat" class="kategori-item">
+        <div class="kategori-circle">
+          <img src="img/kat-adat.png" alt="Pakaian Adat" onerror="this.style.display='none'">
+        </div>
+        <span>Pakaian Adat</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Rekomendasi Kostum -->
+  <section class="section-container">
+    <div class="section-header">
+      <h2>Rekomendasi <span>Kostum</span></h2>
+      <a href="katalog.html" class="link-lihat-semua">Lihat Semua &gt;</a>
+    </div>
+    <div class="kostum-grid" id="rekomendasiGrid"></div>
+  </section>
+
+  <!-- Paling Sering Disewa Bulan Ini -->
+  <section class="popular-section">
+    <div class="popular-header">
+      <h2>Paling Sering Disewa Bulan Ini</h2>
+      <a href="katalog.html">Buka Semua Koleksi &gt;</a>
+    </div>
+    <div class="popular-grid" id="popularGrid"></div>
+  </section>
+
+  <!-- Frequently Asked Questions (FAQ) -->
+  <section class="faq-wrapper">
+    <div class="faq-box">
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p class="faq-subtitle">Ketahui informasi seputar tata cara penyewaan dan kebijakan layanan kami.</p>
+      <div class="faq-list" id="faqAccordionList"></div>
+    </div>
+  </section>
+
+  <!-- Kunjungi Galeri Kami + Google Maps -->
+  <section class="galeri-section" id="lokasi-toko">
+    <h2>Kunjungi Galeri Kami</h2>
+    <p class="galeri-subtitle">Datang langsung ke showroom kami untuk fitting eksklusif dan melihat koleksi secara langsung.</p>
+    <div class="galeri-grid">
+      <div class="maps-card">
+        <iframe
+          src="https://maps.google.com/maps?q=Perum%20Saxophone%20Land%20No.15,%20Jatimulyo,%20Kec.%20Lowokwaru,%20Kota%20Malang,%20Jawa%20Timur%2065142&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Lokasi Sewa Kostum Malang">
+        </iframe>
+      </div>
+      <div class="info-toko-card">
+        <div class="info-block">
+          <h3>Alamat</h3>
+          <p>Perum Saxophone Land No.15, Jatimulyo, Kec. Lowokwaru, Kota Malang, Jawa Timur 65142</p>
+        </div>
+        <div class="info-block">
+          <h3>Jam Operasional</h3>
+          <p>Senin - Sabtu<br>09.00 - 19.00 WIB</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Global -->
+  <footer class="footer" id="global-footer"></footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/beranda.js"></script>
+</body>
+</html>

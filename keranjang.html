@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang Sewa - Sewa Kostum Malang</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/keranjang.css">
+</head>
+<body>
+  <header class="navbar" id="global-navbar"></header>
+
+  <main class="keranjang-main">
+    <div class="keranjang-container">
+      <h1>Keranjang Sewa</h1>
+
+      <div class="keranjang-toolbar">
+        <label class="checkbox-label">
+          <input type="checkbox" id="checkSelectAll">
+          <span>Pilih Semua</span>
+        </label>
+        <button type="button" class="btn-hapus-terpilih" id="btnDeleteSelected">Hapus Terpilih</button>
+      </div>
+
+      <div class="keranjang-layout">
+        <!-- Daftar Item -->
+        <div class="keranjang-items-list" id="keranjangItemsList"></div>
+
+        <!-- Ringkasan Sewa -->
+        <div class="ringkasan-card">
+          <h3>Ringkasan Sewa</h3>
+          <div class="ringkasan-sub" id="ringkasanSubtitle">Subtotal (0 Kostum)</div>
+          <div class="ringkasan-breakdown" id="ringkasanBreakdown"></div>
+          <div class="ringkasan-total">
+            <span>Total Bayar :</span>
+            <strong id="ringkasanTotalAmount">Rp. 0</strong>
+          </div>
+          <button type="button" class="btn-lanjut-bayar" id="btnLanjutPembayaran">Lanjut Ke Pembayaran</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" id="global-footer"></footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/keranjang.js"></script>
+</body>
+</html>

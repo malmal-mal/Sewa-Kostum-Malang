@@ -1,0 +1,136 @@
+.profil-main {
+  padding: 36px 8% 60px;
+  flex: 1;
+}
+
+.profil-wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.profil-wrapper h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--brown-accent);
+  margin-bottom: 16px;
+}
+
+.profil-card {
+  background-color: var(--cream-bg);
+  border-radius: 18px;
+  padding: 30px 38px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid #ecdcd2;
+}
+
+.profil-top-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 20px;
+}
+
+.avatar-upload-box {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.avatar-upload-box img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--brown-accent);
+}
+
+.avatar-edit-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  background-color: var(--text-dark);
+  color: var(--white);
+  border-radius: 50%;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profil-top-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.profil-divider {
+  border: none;
+  border-top: 1px solid #d9c3b6;
+  margin-bottom: 22px;
+}
+
+.profil-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.form-group input {
+  background-color: var(--white);
+  border: 1px solid #e2d2c8;
+  border-radius: 14px;
+  padding: 10px 16px;
+  font-size: 13px;
+  color: var(--text-dark);
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: var(--brown-accent);
+}
+
+.profil-submit-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.btn-tetapkan {
+  background-color: var(--dark-green);
+  color: var(--white);
+  border: none;
+  border-radius: 10px;
+  padding: 9px 32px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-tetapkan:hover {
+  background-color: var(--dark-green-hover);
+}
+
+@media (max-width: 650px) {
+  .profil-row-2 {
+    grid-template-columns: 1fr;
+  }
+}

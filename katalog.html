@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Kostum - Sewa Kostum Malang</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/katalog.css">
+</head>
+<body>
+  <header class="navbar" id="global-navbar"></header>
+
+  <main class="katalog-main">
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="filter-group">
+        <label>Umur</label>
+        <div class="custom-select-wrapper" id="ageDropdownWrapper">
+          <div class="custom-select-trigger" id="ageTrigger">
+            <span id="selectedAgeLabel">Semua Umur</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="custom-select-options" id="ageOptions">
+            <div class="option-item" data-value="">Semua Umur</div>
+            <div class="option-item" data-value="Anak">Anak</div>
+            <div class="option-item" data-value="Dewasa">Dewasa</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Kategori</label>
+        <div class="custom-select-wrapper" id="catDropdownWrapper">
+          <div class="custom-select-trigger" id="catTrigger">
+            <span id="selectedCatLabel">Semua Kategori</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="custom-select-options" id="catOptions">
+            <div class="option-item" data-value="">Semua Kategori</div>
+            <div class="option-item" data-value="Onesie">Onesie</div>
+            <div class="option-item" data-value="Halloween">Halloween</div>
+            <div class="option-item" data-value="Profesi">Profesi</div>
+            <div class="option-item" data-value="Anime">Anime</div>
+            <div class="option-item" data-value="Pakaian Adat">Pakaian Adat</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-actions">
+        <button type="button" class="btn-terapkan" id="btnTerapkanFilter">Terapkan</button>
+        <button type="button" class="btn-reset" id="btnResetFilter">Reset</button>
+      </div>
+    </div>
+
+    <!-- Grid Produk Katalog -->
+    <div class="katalog-grid" id="katalogGrid"></div>
+
+    <!-- Pagination -->
+    <div class="pagination-bar" id="paginationBar"></div>
+  </main>
+
+  <footer class="footer" id="global-footer"></footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/katalog.js"></script>
+</body>
+</html>

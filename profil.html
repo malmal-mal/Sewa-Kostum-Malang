@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Data Diri - Sewa Kostum Malang</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/profil.css">
+</head>
+<body>
+  <header class="navbar" id="global-navbar"></header>
+
+  <main class="profil-main">
+    <div class="profil-wrapper">
+      <h1>Profil</h1>
+
+      <form class="profil-card" id="profilForm">
+        <!-- Header Foto & Nama -->
+        <div class="profil-top-header">
+          <label class="avatar-upload-box" for="inputAvatarFile" title="Ganti Foto Profil">
+            <img id="avatarPreview" src="img/default-avatar.png" alt="Avatar" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2280%22 height=%2280%22><rect width=%2280%22 height=%2280%22 fill=%22%23935656%22/><text x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2228%22 fill=%22white%22>👤</text></svg>'">
+            <span class="avatar-edit-badge">&#9998;</span>
+            <input type="file" id="inputAvatarFile" accept="image/*" hidden>
+          </label>
+          <h2 id="displayFullName">Nama Depan + Belakang</h2>
+        </div>
+
+        <hr class="profil-divider">
+
+        <!-- Form Input -->
+        <div class="profil-row-2">
+          <div class="form-group">
+            <label for="inputNamaDepan">Nama Depan</label>
+            <input type="text" id="inputNamaDepan" required>
+          </div>
+          <div class="form-group">
+            <label for="inputNamaBelakang">Nama Belakang</label>
+            <input type="text" id="inputNamaBelakang">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="inputEmail">E-mail</label>
+          <input type="email" id="inputEmail" required>
+        </div>
+
+        <div class="form-group">
+          <label for="inputNoTelp">No Telp</label>
+          <input type="tel" id="inputNoTelp" placeholder="Contoh: 081234567890">
+        </div>
+
+        <div class="form-group">
+          <label for="inputAlamat">Alamat</label>
+          <input type="text" id="inputAlamat" placeholder="Masukkan alamat lengkap...">
+        </div>
+
+        <div class="profil-submit-row">
+          <button type="submit" class="btn-tetapkan">Tetapkan</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer" id="global-footer"></footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/profil.js"></script>
+</body>
+</html>

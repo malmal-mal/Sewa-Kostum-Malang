@@ -1,0 +1,199 @@
+.riwayat-main {
+  padding: 36px 8% 60px;
+  flex: 1;
+}
+
+.riwayat-wrapper {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.riwayat-wrapper h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--brown-accent);
+  margin-bottom: 18px;
+}
+
+.riwayat-box {
+  background-color: var(--cream-bg);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+.riwayat-scroll-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 520px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.riwayat-card {
+  background-color: var(--white);
+  border: 1.5px solid #e2c5be;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.riwayat-card-top-bar {
+  background-color: var(--pink-pastel);
+  padding: 5px 14px;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--brown-accent);
+}
+
+.riwayat-card-body {
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.riwayat-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.riwayat-img {
+  width: 64px;
+  height: 68px;
+  border: 1px solid #eee0d8;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.riwayat-img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.riwayat-info h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.riwayat-price {
+  font-size: 12px;
+  font-weight: 700;
+  color: #38761D;
+  margin-bottom: 6px;
+}
+
+.riwayat-badges {
+  display: flex;
+  gap: 6px;
+}
+
+.riwayat-badges span {
+  background-color: var(--cream-bg);
+  border: 1px solid #e6d5cb;
+  border-radius: 8px;
+  padding: 2px 10px;
+  font-size: 9.5px;
+  color: var(--brown-accent);
+}
+
+.riwayat-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.status-pill {
+  background-color: var(--pink-pastel);
+  color: var(--brown-accent);
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 14px;
+  border-radius: 10px;
+}
+
+.btn-riwayat-action {
+  background-color: var(--dark-green);
+  color: var(--white);
+  border: none;
+  border-radius: 10px;
+  padding: 5px 16px;
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ==================== PROGRESS TRACKER ==================== */
+.riwayat-tracker {
+  display: none;
+  padding: 12px 24px 18px;
+  border-top: 1px dashed #ead8ce;
+  background-color: #fffcfa;
+}
+
+.riwayat-tracker.open {
+  display: block;
+}
+
+.tracker-steps {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  margin: 10px 0 14px;
+}
+
+.tracker-steps::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background-color: #d6d6d6;
+  z-index: 1;
+}
+
+.tracker-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  z-index: 2;
+  font-size: 10px;
+  color: #888;
+}
+
+.tracker-dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #cccccc;
+}
+
+.tracker-step.done .tracker-dot {
+  background-color: var(--dark-green);
+}
+
+.tracker-step.done {
+  color: var(--dark-green);
+  font-weight: 600;
+}
+
+.btn-sembunyikan {
+  background-color: var(--dark-green);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  padding: 4px 14px;
+  font-size: 10px;
+  cursor: pointer;
+}

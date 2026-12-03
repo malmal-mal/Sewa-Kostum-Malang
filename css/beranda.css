@@ -1,0 +1,498 @@
+/* ==================== HERO SECTION (FULL TINGGI LAYAR) ==================== */
+.hero-section {
+  background-color: var(--dark-green);
+  color: var(--white);
+  min-height: calc(100vh - 70px);
+  padding: 46px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.hero-left {
+  max-width: 580px;
+  margin-left: 36px;
+  padding-left: 24px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  color: #f4faf3;
+  padding: 5px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.hero-left h1 {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  letter-spacing: -0.5px;
+}
+
+.hero-left p {
+  font-size: 18px;
+  line-height: 1.65;
+  color: #e6f0e4;
+  margin-bottom: 28px;
+  max-width: 500px;
+}
+
+.btn-jelajahi {
+  display: inline-block;
+  background-color: #D29696;
+  color: var(--white);
+  padding: 12px 32px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+
+.btn-jelajahi:hover {
+  background-color: #c28080;
+  transform: translateY(-2px);
+}
+
+.hero-right {
+  flex: 1.15;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-graphic-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.hero-graphic-box img {
+  max-width: 1000px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 14px 20px rgba(0, 0, 0, 0.25));
+}
+
+/* Bayangan lembut di bawah gambar */
+.hero-graphic-box::after {
+  content: "";
+  width: 62%;
+  height: 34px;
+  margin-top: -12px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.36) 0%, rgba(0, 0, 0, 0.14) 55%, transparent 75%);
+  filter: blur(5px);
+  z-index: 1;
+}
+
+.hero-fallback-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px dashed var(--pink-pastel);
+  border-radius: 24px;
+  padding: 36px;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.bubble-tag {
+  background: var(--white);
+  color: var(--dark-green);
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+.bubble-tag {
+  background: var(--white);
+  color: var(--dark-green);
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* ==================== KATEGORI & REKOMENDASI ==================== */
+.section-container {
+  padding: 40px 8%;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.section-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--brown-accent);
+}
+
+.section-header h2 span {
+  color: #C78C8C;
+}
+
+.link-lihat-semua {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--brown-accent);
+}
+
+.kategori-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.kategori-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s;
+}
+
+.kategori-item:hover {
+  transform: translateY(-4px);
+}
+
+.kategori-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background-color: var(--pink-pastel);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 12px;
+  box-shadow: var(--shadow-soft);
+}
+
+.kategori-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.kategori-item span {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--brown-accent);
+}
+
+/* ==================== CARD KOSTUM ==================== */
+.kostum-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.kostum-card {
+  background-color: var(--white);
+  border: 1px solid #ece3dd;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.kostum-card:hover {
+  transform: translateY(-4px);
+}
+
+.kostum-img-slot {
+  width: 100%;
+  height: auto;
+  background-color: var(--white);
+  border-bottom: 1px solid #f0e6e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  position: relative;
+}
+
+.kostum-img-slot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.kostum-body {
+  padding: 12px 14px 16px;
+}
+
+.kostum-body h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.kostum-tags {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.tag-pill {
+  background-color: var(--cream-bg);
+  color: var(--brown-accent);
+  font-size: 10px;
+  padding: 2px 10px;
+  border-radius: 10px;
+  border: 1px solid #eadad0;
+}
+
+.kostum-price {
+  font-size: 13px;
+  font-weight: 700;
+  color: #38761D;
+}
+
+/* ==================== PALING SERING DISEWA ==================== */
+.popular-section {
+  background-color: var(--dark-green);
+  padding: 38px 8%;
+  margin: 16px 0;
+}
+
+.popular-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  color: var(--white);
+}
+
+.popular-header h2 {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.popular-header a {
+  font-size: 12px;
+  color: #dce7d9;
+}
+
+.popular-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.popular-card {
+  background-color: var(--white);
+  border-radius: 14px;
+  width: 100%;
+  height: auto;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.popular-card:hover {
+  transform: scale(1.02);
+}
+
+.popular-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ==================== FAQ SECTION ==================== */
+.faq-wrapper {
+  padding: 40px 8%;
+}
+
+.faq-box {
+  background-color: var(--cream-bg);
+  border-radius: 18px;
+  padding: 36px 5%;
+  text-align: center;
+}
+
+.faq-box h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--brown-accent);
+  margin-bottom: 6px;
+}
+
+.faq-subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.faq-item {
+  background-color: var(--white);
+  border-radius: 10px;
+  border: 1px solid #efe1d8;
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brown-accent);
+  text-align: center;
+}
+
+.faq-question span {
+  flex: 1;
+}
+
+.faq-arrow {
+  transition: transform 0.25s;
+  color: var(--brown-accent);
+}
+
+.faq-item.open .faq-arrow {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 22px 18px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--text-dark);
+  border-top: 1px solid #f6ece6;
+  padding-top: 12px;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+.faq-answer ul {
+  padding-left: 18px;
+}
+
+.faq-answer li {
+  margin-bottom: 6px;
+}
+
+/* ==================== GALERI & MAPS TOKO ==================== */
+.galeri-section {
+  padding: 20px 8% 55px;
+  text-align: center;
+}
+
+.galeri-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--brown-accent);
+  margin-bottom: 6px;
+}
+
+.galeri-subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+}
+
+.galeri-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  text-align: left;
+}
+
+.maps-card {
+  background-color: var(--pink-pastel);
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 270px;
+  border: 2px solid var(--pink-pastel);
+}
+
+.maps-card iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 270px;
+  border: 0;
+  display: block;
+}
+
+.info-toko-card {
+  background-color: var(--pink-pastel);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.info-block h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.info-block p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #5c3a3a;
+}
+
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    min-height: auto;
+  }
+  .kostum-grid,
+  .popular-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .galeri-grid {
+    grid-template-columns: 1fr;
+  }
+}

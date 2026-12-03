@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk - Sewa Kostum Malang</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/masuk.css">
+</head>
+<body>
+  <main class="auth-page-main">
+    <div class="auth-container">
+      <!-- Logo Kiri -->
+      <a href="beranda.html" class="auth-brand-side">
+        <img src="img/logo.png" alt="Sewa Kostum Malang" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="auth-logo-fallback" style="display:none;">
+          <span>SEWA KOSTUM<br>MALANG</span>
+        </div>
+      </a>
+
+      <!-- Form Masuk Kanan -->
+      <form class="auth-form-card" id="masukForm">
+        <h1>Masuk</h1>
+
+        <div class="auth-field">
+          <label for="loginEmail">email</label>
+          <input type="email" id="loginEmail" required>
+        </div>
+
+        <div class="auth-field">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" required>
+        </div>
+
+        <button type="submit" class="btn-masuk-kirim">Kirim</button>
+
+        <p class="auth-switch-text">
+          Belum punya akun? <a href="daftar.html">Daftar sini</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer" id="global-footer"></footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/masuk.js"></script>
+</body>
+</html>

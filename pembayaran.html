@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran - Sewa Kostum Malang</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pembayaran.css">
+</head>
+<body>
+  <header class="navbar" id="global-navbar"></header>
+
+  <main class="pembayaran-main">
+    <div class="pembayaran-container">
+      <a href="javascript:history.back()" class="btn-kembali">&larr; Kembali</a>
+
+      <div class="pembayaran-grid">
+        <!-- Kolom Kiri: Info Pesanan + Metode Pembayaran QRIS -->
+        <div class="pay-left-col">
+          <div class="order-preview-card" id="orderPreviewCard"></div>
+
+          <div class="qris-card">
+            <h3>Metode Pembayaran</h3>
+            <div class="qris-box">
+              <img src="img/qris.png" alt="QRIS Sewa Kostum Malang" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="qris-svg-fallback" style="display:none;">
+                <svg width="140" height="140" viewBox="0 0 100 100" fill="#111">
+                  <rect x="5" y="5" width="30" height="30" fill="none" stroke="#111" stroke-width="6"/>
+                  <rect x="13" y="13" width="14" height="14"/>
+                  <rect x="65" y="5" width="30" height="30" fill="none" stroke="#111" stroke-width="6"/>
+                  <rect x="73" y="13" width="14" height="14"/>
+                  <rect x="5" y="65" width="30" height="30" fill="none" stroke="#111" stroke-width="6"/>
+                  <rect x="13" y="73" width="14" height="14"/>
+                  <rect x="44" y="10" width="12" height="12"/><rect x="44" y="30" width="12" height="25"/>
+                  <rect x="10" y="45" width="25" height="10"/><rect x="65" y="45" width="25" height="10"/>
+                  <rect x="45" y="65" width="15" height="15"/><rect x="70" y="70" width="20" height="20"/>
+                </svg>
+              </div>
+            </div>
+            <p class="qris-note">Scan untuk membayar lewat QRIS</p>
+            <div class="divider-atau">atau</div>
+            <div class="rekening-info">
+              <strong>Nomor Rekening</strong>
+              <span>08146025274023748027</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Upload Bukti, Identitas, Chat Admin & Kirim -->
+        <div class="pay-right-col">
+          <label class="upload-action-btn" for="inputBuktiBayar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <span id="labelBuktiBayar">Masukkan bukti foto pembayaran</span>
+            <input type="file" id="inputBuktiBayar" accept="image/*" hidden>
+          </label>
+
+          <label class="upload-action-btn" for="inputFotoIdentitas">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            <span id="labelFotoIdentitas">Masukkan foto identitas</span>
+            <input type="file" id="inputFotoIdentitas" accept="image/*" hidden>
+          </label>
+
+          <button type="button" class="upload-action-btn" onclick="openAdminChat()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span>Chat dengan admin</span>
+          </button>
+
+          <button type="button" class="btn-kirim-pembayaran" id="btnSubmitPayment">Kirim</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" id="global-footer"></footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/pembayaran.js"></script>
+</body>
+</html>
